@@ -1,6 +1,6 @@
 # Lighthouse report
 
-Generated 2026-12-03 11:28 UTC from commit `0d467fc`.
+Generated 2026-12-03 11:30 UTC from commit `1eb989d`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
